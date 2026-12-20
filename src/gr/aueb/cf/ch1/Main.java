@@ -7,6 +7,7 @@ public class Main {
         // JavaScript
         System.out.println("Welcome to JavaScript Programming!");
         System.out.println("Join us and learn how to code!");
+        System.out.println("I am the best programmer");
     }
 
     public static int sub(int a, int b) {
